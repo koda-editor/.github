@@ -1,0 +1,43 @@
+name: Problema
+description: Algo não funciona como deveria.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Para falhas de segurança, siga o SECURITY.md. Não descreva a falha aqui.
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+      description: Conte também o que você esperava.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir
+      placeholder: |
+        1. Abra...
+        2. Faça...
+        3. Veja...
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão ou commit
+      placeholder: "resultado de git rev-parse --short HEAD"
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: Sistema, ou navegador se for a página
+      placeholder: "Windows 11, Ubuntu 24.04, macOS 15, Firefox..."
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Imagens ou mensagens de erro
+      description: Tire senhas, chaves e nomes de pastas pessoais.
