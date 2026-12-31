@@ -2,6 +2,8 @@
 
 O Koda tem uma versão de janela (`koda`) e uma de terminal (`koda-tui`), sobre o mesmo motor de texto.
 
+**Site:** [koda-editor.vercel.app](https://koda-editor.vercel.app), com um editor que funciona na própria página.
+
 ## Repositórios
 
 | Repositório | O que tem |
