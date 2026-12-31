@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- Arte da organização. Abra com ?w=1024&h=1024 ou ?w=1280&h=640&title=koda-site&text=... -->
+<html lang="pt-BR"><meta charset="utf-8"><title>Arte do Koda</title>
+<style>
+@font-face { font-family: Anybody; src: url(../../koda-site/site/fonts/anybody.woff2); font-weight: 100 900; font-stretch: 50% 150%; }
+@font-face { font-family: Instrument; src: url(../../koda-site/site/fonts/instrument-sans.woff2); font-weight: 400 700; }
+body { margin: 0; background: #090a09; color: #f4f6f1; overflow: hidden; }
+canvas { display: block; }
+.copy { position: absolute; left: 84px; bottom: 80px; width: 560px; }
+h1 { font: 800 92px/1 Anybody; font-stretch: 110%; letter-spacing: -.03em; margin: 0 0 22px; white-space: nowrap; }
+p { font: 500 34px/1.3 Instrument; color: #b9c0b3; margin: 0; }
+</style>
+<canvas></canvas><div class="copy" hidden><h1></h1><p></p></div>
+<script>
+const q = new URLSearchParams(location.search), W = +q.get('w') || 1024, H = +q.get('h') || 1024;
+const c = document.querySelector('canvas'), x = c.getContext('2d'); c.width = W; c.height = H;
+const mark = new Path2D('M12 13.2 Q12 12 13.2 12 L18.8 12 Q20 12 20 13.2 L20 50.8 Q20 52 18.8 52 L13.2 52 Q12 52 12 50.8 Z M24.85 32.85 Q24 32 24.85 31.15 L43.15 12.85 Q44 12 45.2 12 L53.8 12 Q55 12 54.15 12.85 L35.85 31.15 Q35 32 35.85 32.85 L54.15 51.15 Q55 52 53.8 52 L45.2 52 Q44 52 43.15 51.15 Z');
+const code = 'fn open(path) -> Buffer { let rope = Rope::map(file); for line in view.rows() { draw(line, &theme); } } impl Editor { pub fn edit(&mut self, at: ByteOffset) } ';
+const wide = W > H, size = wide ? H * 1.02 : W * 1.0;           // lado do quadro de 64 unidades
+const ox = wide ? W - size * 1.05 : W * -.075, oy = wide ? H * .06 : H * .07;
+const depth = 26, dx = size * .0062, dy = size * -.0056, k = size / 64;
+const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+function clip(i) { x.translate(ox + dx * i, oy + dy * i); x.scale(k, k); x.clip(mark); }
+document.fonts.ready.then(() => {
+  x.fillStyle = '#090a09'; x.fillRect(0, 0, W, H);
+  const px = size * .0205;
+  for (let i = depth; i > 0; i--) {                               // fatias de código, do fundo para a frente
+    const t = 1 - i / depth;
+    x.save(); clip(i);
+    x.fillStyle = `rgb(${mix([10, 13, 10], [16, 26, 12], t)})`; x.fillRect(0, 0, 64, 64);
+    x.scale(1 / k, 1 / k); x.font = `600 ${px}px Consolas, monospace`; x.textBaseline = 'top';
+    x.fillStyle = `rgb(${mix([20, 32, 17], [116, 172, 74], t ** 1.6)})`;
+    for (let r = 0; r * px < size; r++) x.fillText((code + code).slice((r * 37 + i * 11) % code.length).padEnd(200, code), 0, r * px);
+    x.restore();
+  }
+  x.save(); clip(0); x.fillStyle = '#a3e76d'; x.fillRect(0, 0, 64, 64); x.restore();
+  if (q.get('title')) { const d = document.querySelector('.copy'); d.hidden = false; d.children[0].textContent = q.get('title'); d.children[1].textContent = q.get('text'); }
+  document.body.dataset.ready = '1';
+});
+</script></html>
