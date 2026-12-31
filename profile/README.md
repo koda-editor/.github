@@ -1,20 +1,22 @@
-<p align="center"><img src="https://raw.githubusercontent.com/koda-editor/.github/main/profile/koda.jpg" alt="Código gigante, editor leve" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/koda-editor/.github/main/profile/koda-en.jpg" alt="Giant code, light editor" width="100%"></p>
 
-O Koda tem uma versão de janela (`koda`) e uma de terminal (`koda-tui`), sobre o mesmo motor de texto.
+**English** | [Português](https://github.com/koda-editor/.github/blob/main/profile/README.pt-BR.md)
 
-**Site:** [koda-editor.vercel.app](https://koda-editor.vercel.app), com um editor que funciona na própria página.
+Koda comes as a window (`koda`) and as a terminal app (`koda-tui`), both on the same text engine.
 
-## Repositórios
+**Website:** [koda-editor.vercel.app](https://koda-editor.vercel.app/?lang=en), with an editor that works on the page itself.
 
-| Repositório | O que tem |
+## Repositories
+
+| Repository | What is inside |
 | --- | --- |
-| [koda-edit](https://github.com/koda-editor/koda-edit) | O editor: motor de texto, janela, terminal, Git, LSP, extensões e Agentes opcionais |
-| [koda-site](https://github.com/koda-editor/koda-site) | A página do projeto, em português e inglês, com um editor de demonstração |
-| [.github](https://github.com/koda-editor/.github) | Este perfil e os modelos de issue e PR usados pelos repositórios |
+| [koda-edit](https://github.com/koda-editor/koda-edit) | The editor: text engine, window, terminal, Git, LSP, extensions and optional Agents |
+| [koda-site](https://github.com/koda-editor/koda-site) | The project's page, in English and Portuguese, with a demo editor |
+| [.github](https://github.com/koda-editor/.github) | This profile and the issue and PR templates shared by the repositories |
 
-## Experimentar
+## Try it
 
-Ainda não há instalador. Com Git e [Rust](https://rustup.rs):
+There is no installer yet. With Git and [Rust](https://rustup.rs):
 
 ```bash
 git clone https://github.com/koda-editor/koda-edit
@@ -22,10 +24,10 @@ cd koda-edit
 cargo run --release --locked -p koda-app --bin koda
 ```
 
-## Participar
+## Get involved
 
-- **Mudar o editor:** comece pelo [AGENTS.md](https://github.com/koda-editor/koda-edit/blob/main/AGENTS.md) e pelos [ADRs](https://github.com/koda-editor/koda-edit/tree/main/docs/architecture).
-- **Mudar a página:** comece pelo [README do koda-site](https://github.com/koda-editor/koda-site#readme).
-- **Relatar um problema:** abra uma issue no repositório onde ele acontece.
+- **Change the editor:** start with [AGENTS.md](https://github.com/koda-editor/koda-edit/blob/main/AGENTS.md) and the [ADRs](https://github.com/koda-editor/koda-edit/tree/main/docs/architecture), both in Portuguese.
+- **Change the page:** start with the [koda-site README](https://github.com/koda-editor/koda-site#readme).
+- **Report a problem:** open an issue in the repository where it happens.
 
-Código sob a licença MPL-2.0.
+The code is under the MPL-2.0 license.

@@ -1,12 +1,14 @@
 # .github
 
-Perfil da organização Koda e arquivos usados por todos os repositórios dela.
+**English** | [Português](README.pt-BR.md)
 
-| Caminho | Uso |
+The Koda organization's profile and the files shared by all of its repositories.
+
+| Path | Purpose |
 | --- | --- |
-| `profile/README.md` | Página inicial da organização |
-| `brand/` | Foto da organização, capas dos repositórios e a página que as desenha (`art.html`, com o `koda-site` na pasta ao lado) |
-| `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md` | Valem para o repositório que não tiver o próprio |
-| `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md` | Modelos de issue e PR, com a mesma regra |
+| `profile/README.md` | The organization's home page |
+| `brand/` | The organization's picture, the repository covers and the page that draws them (`art.html`, with `koda-site` in the folder next to it) |
+| `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md` | Apply to any repository that does not have its own (in Portuguese) |
+| `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md` | Issue and PR templates, under the same rule (in Portuguese) |
 
-O que é de um repositório só fica nele, por exemplo regras de arquitetura e CI.
+Anything that belongs to a single repository stays there, such as architecture rules and CI.
