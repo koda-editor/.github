@@ -1,9 +1,3 @@
-<p align="center"><img src="https://raw.githubusercontent.com/koda-editor/koda-site/main/site/img/koda.svg" alt="Koda" width="96"></p>
-
-<h1 align="center">Koda</h1>
-
-<p align="center">Editor de código nativo e aberto, feito em Rust. Leve, local e sem telemetria.</p>
-
 <p align="center"><img src="https://raw.githubusercontent.com/koda-editor/.github/main/profile/koda.jpg" alt="Código gigante, editor leve" width="100%"></p>
 
 O Koda tem uma versão de janela (`koda`) e uma de terminal (`koda-tui`), sobre o mesmo motor de texto.
